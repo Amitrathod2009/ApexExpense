@@ -1,97 +1,336 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# ApexExpense 💰
 
-# Getting Started
+A premium offline-first Expense Tracker application built with React Native CLI and TypeScript. Designed with clean architecture, scalable state management, local-first data storage, analytics dashboards, and modern fintech-inspired UI/UX.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## ✨ Features
 
-## Step 1: Start Metro
+### 🔐 Authentication
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+* Login & Signup
+* Social Authentication
+* Biometric Authentication
+* Secure Credential Storage
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### 📊 Dashboard
 
-```sh
-# Using npm
-npm start
+* Monthly Expense Overview
+* Expense Analytics
+* Budget Tracking
+* Animated Statistics Cards
+* Interactive Charts
 
-# OR using Yarn
-yarn start
+### 💸 Expense Management
+
+* Add, Edit & Delete Expenses
+* Category Management
+* Receipt Image Attachments
+* Notes & Tags
+* Recurring Expenses
+* Advanced Search & Filters
+
+### 📱 Offline First
+
+* Fully Functional Without Internet
+* Local Database Storage
+* Background Sync Queue
+* Automatic Retry Mechanism
+* Sync Status Indicators
+* Conflict Resolution Strategy
+
+### 📈 Reports & Analytics
+
+* Weekly Reports
+* Monthly Reports
+* Yearly Reports
+* Pie Charts
+* Bar Charts
+* PDF Export
+* CSV Export
+* Word Report Export
+
+### 🔔 Notifications
+
+* Budget Alerts
+* Monthly Reminders
+* Local Notifications
+* Push Notifications
+
+### ⚙️ Settings
+
+* Dark Mode
+* Theme Customization
+* Currency Selection
+* Backup & Restore
+
+## 🛠 Tech Stack
+
+### Core
+
+* React Native CLI
+* React Native 0.85.3
+* React 19.2.3
+* TypeScript
+* React Navigation v7
+* Yarn 3.6.4
+
+### State Management
+
+* Zustand
+* TanStack Query
+
+### Forms & Validation
+
+* React Hook Form
+* @hookform/resolvers
+* Zod
+
+### Storage & Database
+
+* MMKV Storage
+* WatermelonDB / SQLite
+* react-native-sqlite-storage
+
+> Current package setup uses `react-native-sqlite-storage`. WatermelonDB is mentioned as an architectural option, but it is not currently installed in `package.json`.
+
+### UI & Animation
+
+* NativeWind (Tailwind CSS)
+* React Native Paper
+* React Native SVG
+* React Native Reanimated
+* React Native Gesture Handler
+* React Native Safe Area Context
+* React Native Screens
+* React Native Vector Icons
+* React Native Worklets
+* Victory Native Charts
+
+> Current screens use custom React Native components, NativeWind/Tailwind configuration, React Native SVG icons/charts, Reanimated, Gesture Handler, Safe Area Context, Screens, and FlashList. React Native Paper and Victory Native are installed dependencies available for UI/chart work.
+
+### Export & Sharing
+
+* react-native-html-to-pdf
+* react-native-file-access
+* react-native-share
+
+### Performance
+
+* FlashList
+* Lazy Loading
+* Pagination
+* Memoization
+* Optimized Re-renders
+
+### Monitoring
+
+* Firebase App
+* Firebase Cloud Messaging
+* Background Fetch
+* Sentry
+* React Native Permissions
+
+### Testing
+
+* Jest
+* React Native Testing Library
+* React Test Renderer
+* ESLint
+* Prettier
+
+> Current test dependencies include Jest and React Test Renderer. Add `@testing-library/react-native` if you want the React Native Testing Library line to be fully backed by `package.json`.
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── app/
+├── features/
+│   ├── auth/
+│   ├── dashboard/
+│   ├── expenses/
+│   ├── reports/
+│   ├── categories/
+│   ├── sync/
+│   └── profile/
+├── components/
+├── hooks/
+├── navigation/
+├── services/
+├── storage/
+├── theme/
+├── types/
+├── utils/
+└── assets/
 ```
 
-## Step 2: Build and run your app
+> Current folders include `src/app`, `src/assets/images`, `src/components`, `src/features`, `src/navigation`, `src/services`, `src/storage`, `src/theme`, `src/types`, and `src/utils`. Add `src/hooks` when shared hooks are introduced.
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+---
 
-### Android
+## 📸 Screenshots
 
-```sh
-# Using npm
-npm run android
+### Splash Screen
 
-# OR using Yarn
-yarn android
+![Splash](assets/screenshots/splash.png)
+
+### Dashboard
+
+![Dashboard](assets/screenshots/dashboard.png)
+
+### Expense List
+
+![Expense List](assets/screenshots/expenses.png)
+
+### Add Expense
+
+![Add Expense](assets/screenshots/add-expense.png)
+
+### Reports
+
+![Reports](assets/screenshots/reports.png)
+
+### Profile
+
+![Profile](assets/screenshots/profile.png)
+
+> Add your screenshots inside the `assets/screenshots` folder and update filenames if needed.
+
+> Current repository assets are stored in `src/assets/images`. If you keep screenshots under `assets/screenshots`, create that folder at the project root, or update the screenshot paths to `src/assets/...`.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+* Node.js >= 22.11.0
+* Yarn 3.6.4
+* React Native CLI
+* Android Studio
+* Xcode (macOS)
+* CocoaPods
+
+### Installation
+
+```bash
+git clone https://github.com/Amitrathod2009/ApexExpense
+
+cd ApexExpense
+
+npm install
+```
+
+This project declares Yarn as the package manager:
+
+```bash
+yarn install
 ```
 
 ### iOS
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
+```bash
+cd ios
+pod install
+cd ..
 ```
 
-Then, and every time you update your native dependencies, run:
+### Run Android
 
-```sh
-bundle exec pod install
+```bash
+npm run android
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+### Run iOS
 
-```sh
-# Using npm
+```bash
 npm run ios
-
-# OR using Yarn
-yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+### Start Metro
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+```bash
+npm run start
+```
 
-## Step 3: Modify your app
+### Lint
 
-Now that you have successfully run the app, let's make changes!
+```bash
+npm run lint
+```
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+---
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+## 🎨 Design Philosophy
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+ApexExpense follows a modern fintech-inspired design system influenced by:
 
-## Congratulations! :tada:
+* Apple Design Language
+* Linear
+* Revolut
+* Modern SaaS Products
 
-You've successfully run and modified your React Native App. :partying_face:
+### Theme Colors
 
-### Now what?
+| Color   | Hex     |
+| ------- | ------- |
+| Primary | #111827 |
+| Accent  | #2563EB |
+| Success | #22C55E |
+| Warning | #F59E0B |
+| Surface | #FFFFFF |
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+---
 
-# Troubleshooting
+## 🏗 Architecture
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+The application follows:
 
-# Learn More
+* Clean Architecture
+* Feature-Based Structure
+* Offline-First Design
+* Scalable State Management
+* Repository Pattern
+* Service Layer Separation
 
-To learn more about React Native, take a look at the following resources:
+---
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+## 🧪 Testing
+
+```bash
+npm run test
+```
+
+---
+
+## 📦 Production Features
+
+* Offline Support
+* Background Synchronization
+* Push Notifications
+* Error Monitoring
+* Performance Optimization
+* Secure Storage
+* Analytics Dashboard
+
+---
+
+## 👨‍💻 Author
+
+**Amit Rathod**
+
+Frontend Developer | React Native Developer
+
+* React Native
+* TypeScript
+* React.js
+* Mobile App Development
+
+LinkedIn: https://linkedin.com/in/amit-reactnative-js
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
